@@ -1006,6 +1006,16 @@
       "url": "https://github.com/imsi32/yatline.yazi"
     },
     {
+      "name": "itsPoipoi/localsend-cli.yazi",
+      "stars": 0,
+      "forks": 0,
+      "updated_at": "2026-11-29T12:25:54Z",
+      "created_at": "2026-11-29T12:22:57Z",
+      "description": "Send files and directories from Yazi to nearby devices with LocalSend, in the background with progress.",
+      "language": "Lua",
+      "url": "https://github.com/itsPoipoi/localsend-cli.yazi"
+    },
+    {
       "name": "iynaix/time-travel.yazi",
       "stars": 33,
       "forks": 1,
@@ -1366,6 +1376,16 @@
       "url": "https://github.com/passion0102/mermaid.yazi"
     },
     {
+      "name": "philocalyst/mu-view.yazi",
+      "stars": 1,
+      "forks": 1,
+      "updated_at": "2026-11-21T04:51:46Z",
+      "created_at": "2025-03-08T22:29:19Z",
+      "description": "An email previewer for yazi",
+      "language": "Lua",
+      "url": "https://github.com/philocalyst/mu-view.yazi"
+    },
+    {
       "name": "pirafrank/what-size.yazi",
       "stars": 66,
       "forks": 9,
@@ -1686,5 +1706,5 @@
       "url": "https://github.com/yukimura1227/vim-yazi"
     }
   ],
-  "last_update": "2026-11-30T05:59:25.459746+00:00"
+  "last_update": "2026-12-07T06:02:07.475969+00:00"
 }

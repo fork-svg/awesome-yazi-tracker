@@ -4,7 +4,7 @@
 
 **更新频率**: 每周自动更新
 
-**最后更新**: 2026-11-30 05:59:25
+**最后更新**: 2026-12-07 06:02:07
 
 ---
 
@@ -12,9 +12,9 @@
 
 | 指标 | 数值 |
 |------|------|
-| 插件总数 | **169** |
-| 总 Star 数 | **7,724** |
-| 平均 Star 数 | **45.7** |
+| 插件总数 | **171** |
+| 总 Star 数 | **7,725** |
+| 平均 Star 数 | **45.2** |
 
 ---
 
@@ -169,28 +169,30 @@
 | 145 | [snapshots.yazi](https://github.com/Mikilio/snapshots.yazi) | ⭐ 1 | 🍴 0 | Lua | 2026-01-30 | Visit past snapshots of your current directory ... |
 | 146 | [localsend.yazi](https://github.com/pakhromov/localsend.yazi) | ⭐ 1 | 🍴 0 | Lua | 2026-08-25 | Plugin for yazi file manager. Send selected fil... |
 | 147 | [smart-tab.yazi](https://github.com/pakhromov/smart-tab.yazi) | ⭐ 1 | 🍴 1 | Lua | 2026-10-29 | Plugin for yazi file manager. Switch to the nex... |
-| 148 | [gridview.yazi](https://github.com/skylightlim/gridview.yazi) | ⭐ 1 | 🍴 0 | Lua | 2026-09-25 | Thumbnail grid view for yazi, drawn by swayimg ... |
-| 149 | [confirm-open.yazi](https://github.com/walldmtd/confirm-open.yazi) | ⭐ 1 | 🍴 0 | Lua | 2026-08-23 | A Yazi plugin to show a confirmation popup when... |
-| 150 | [vscode.yazi.git](https://github.com/956MB/vscode.yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
-| 151 | [f3d.yazi](https://github.com/DervexDev/f3d.yazi) | ⭐ 0 | 🍴 1 | Lua | 2026-10-16 | Yazi 3D model previewer with orbit, zoom & mode... |
-| 152 | [fg.yazi.git](https://github.com/DreamMaoMao/fg.yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
-| 153 | [far-too-yazi.git](https://github.com/PHONE1X/far-too-yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
-| 154 | [mdv-previewer.yazi.git](https://github.com/WhoSowSee/mdv-previewer.yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
-| 155 | [whoosh.yazi.git](https://github.com/WhoSowSee/whoosh.yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
-| 156 | [fits-preview.yazi](https://github.com/cxwx/fits-preview.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-06-30 | fits preview plugin in yazi |
-| 157 | [yazi-plugin-restic](https://github.com/goldfix/yazi-plugin-restic) | ⭐ 0 | 🍴 0 | Lua | 2026-10-22 | Yazi plugin to browse and restore Restic snapsh... |
-| 158 | [smart-arrow.yazi](https://github.com/jessefarinacci/smart-arrow.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-01-29 | - |
-| 159 | [encapsulate.yazi](https://github.com/lesliek-dev/encapsulate.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-09-03 | A basic Yazi plugin to move individual selected... |
-| 160 | [batch-rename-gui.yazi](https://github.com/pakhromov/batch-rename-gui.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-08-26 | Plugin for yazi file manager. Rename multiple s... |
-| 161 | [goto-file-dir.yazi](https://github.com/pakhromov/goto-file-dir.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-04-25 | Plugin for yazi file manager. Navigate to the d... |
-| 162 | [paste-navigate.yazi](https://github.com/pakhromov/paste-navigate.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-04-25 | Plugin for yazi file manager. Navigate to or cr... |
-| 163 | [to-pdf-preview.yazi](https://github.com/pakhromov/to-pdf-preview.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-08-26 | Plugin for yazi file manager. Preview any file ... |
-| 164 | [xcursor-preview.yazi](https://github.com/pakhromov/xcursor-preview.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-05-15 | Plugin for yazi file manager. Preview xcursor f... |
-| 165 | [video-grid.yazi](https://github.com/ryanda/video-grid.yazi) | ⭐ 0 | 🍴 1 | Lua | 2026-04-17 | - |
-| 166 | [croc-send.yazi](https://github.com/tasnimAlam/croc-send.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-08-30 | - |
-| 167 | [video-duration.yazi](https://github.com/tasnimAlam/video-duration.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-04-29 | - |
-| 168 | [dsh-tui.yazi](https://github.com/tr1v3r/agent-tui.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-10-07 | Launch terminal coding agents from Yazi with se... |
-| 169 | [epub-preview.yazi](https://github.com/tr1v3r/epub-preview.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-10-06 | Yazi plugin to preview EPUB covers through PyMuPDF |
+| 148 | [mu-view.yazi](https://github.com/philocalyst/mu-view.yazi) | ⭐ 1 | 🍴 1 | Lua | 2026-11-21 | An email previewer for yazi |
+| 149 | [gridview.yazi](https://github.com/skylightlim/gridview.yazi) | ⭐ 1 | 🍴 0 | Lua | 2026-09-25 | Thumbnail grid view for yazi, drawn by swayimg ... |
+| 150 | [confirm-open.yazi](https://github.com/walldmtd/confirm-open.yazi) | ⭐ 1 | 🍴 0 | Lua | 2026-08-23 | A Yazi plugin to show a confirmation popup when... |
+| 151 | [vscode.yazi.git](https://github.com/956MB/vscode.yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
+| 152 | [f3d.yazi](https://github.com/DervexDev/f3d.yazi) | ⭐ 0 | 🍴 1 | Lua | 2026-10-16 | Yazi 3D model previewer with orbit, zoom & mode... |
+| 153 | [fg.yazi.git](https://github.com/DreamMaoMao/fg.yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
+| 154 | [far-too-yazi.git](https://github.com/PHONE1X/far-too-yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
+| 155 | [mdv-previewer.yazi.git](https://github.com/WhoSowSee/mdv-previewer.yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
+| 156 | [whoosh.yazi.git](https://github.com/WhoSowSee/whoosh.yazi.git) | ⭐ 0 | 🍴 0 | - | - | - |
+| 157 | [fits-preview.yazi](https://github.com/cxwx/fits-preview.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-06-30 | fits preview plugin in yazi |
+| 158 | [yazi-plugin-restic](https://github.com/goldfix/yazi-plugin-restic) | ⭐ 0 | 🍴 0 | Lua | 2026-10-22 | Yazi plugin to browse and restore Restic snapsh... |
+| 159 | [localsend-cli.yazi](https://github.com/itsPoipoi/localsend-cli.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-11-29 | Send files and directories from Yazi to nearby ... |
+| 160 | [smart-arrow.yazi](https://github.com/jessefarinacci/smart-arrow.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-01-29 | - |
+| 161 | [encapsulate.yazi](https://github.com/lesliek-dev/encapsulate.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-09-03 | A basic Yazi plugin to move individual selected... |
+| 162 | [batch-rename-gui.yazi](https://github.com/pakhromov/batch-rename-gui.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-08-26 | Plugin for yazi file manager. Rename multiple s... |
+| 163 | [goto-file-dir.yazi](https://github.com/pakhromov/goto-file-dir.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-04-25 | Plugin for yazi file manager. Navigate to the d... |
+| 164 | [paste-navigate.yazi](https://github.com/pakhromov/paste-navigate.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-04-25 | Plugin for yazi file manager. Navigate to or cr... |
+| 165 | [to-pdf-preview.yazi](https://github.com/pakhromov/to-pdf-preview.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-08-26 | Plugin for yazi file manager. Preview any file ... |
+| 166 | [xcursor-preview.yazi](https://github.com/pakhromov/xcursor-preview.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-05-15 | Plugin for yazi file manager. Preview xcursor f... |
+| 167 | [video-grid.yazi](https://github.com/ryanda/video-grid.yazi) | ⭐ 0 | 🍴 1 | Lua | 2026-04-17 | - |
+| 168 | [croc-send.yazi](https://github.com/tasnimAlam/croc-send.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-08-30 | - |
+| 169 | [video-duration.yazi](https://github.com/tasnimAlam/video-duration.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-04-29 | - |
+| 170 | [dsh-tui.yazi](https://github.com/tr1v3r/agent-tui.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-10-07 | Launch terminal coding agents from Yazi with se... |
+| 171 | [epub-preview.yazi](https://github.com/tr1v3r/epub-preview.yazi) | ⭐ 0 | 🍴 0 | Lua | 2026-10-06 | Yazi plugin to preview EPUB covers through PyMuPDF |
 
 ---
 
@@ -198,18 +200,18 @@
 
 ### 最近 30 天更新的插件
 
-最近 30 天内有 **15** 个插件更新：
+最近 30 天内有 **10** 个插件更新：
 
 - [yazi.nvim](https://github.com/mikavilpas/yazi.nvim) - 更新于 2026-11-15
 - [flavors](https://github.com/yazi-rs/flavors) - 更新于 2026-11-09
 - [plugins](https://github.com/yazi-rs/plugins) - 更新于 2026-11-10
-- [yatline.yazi](https://github.com/imsi32/yatline.yazi) - 更新于 2026-11-02
-- [sshfs.yazi](https://github.com/uhs-robert/sshfs.yazi) - 更新于 2026-11-02
-- [projects.yazi](https://github.com/MasouShizuka/projects.yazi) - 更新于 2026-11-02
 - [augment-command.yazi](https://github.com/hankertrix/augment-command.yazi) - 更新于 2026-11-14
-- [whoosh.yazi](https://github.com/WhoSowSee/whoosh.yazi) - 更新于 2026-11-05
 - [yazi-plugins](https://github.com/AminurAlam/yazi-plugins) - 更新于 2026-11-11
-- [nord.yazi](https://github.com/AdithyanA2005/nord.yazi) - 更新于 2026-10-31
+- [fuse-archive.yazi](https://github.com/boydaihungst/fuse-archive.yazi) - 更新于 2026-11-08
+- [supaline.yazi](https://github.com/yohkuri/supaline.yazi) - 更新于 2026-11-06
+- [autosave.yazi](https://github.com/pakhromov/autosave.yazi) - 更新于 2026-11-13
+- [mu-view.yazi](https://github.com/philocalyst/mu-view.yazi) - 更新于 2026-11-21
+- [localsend-cli.yazi](https://github.com/itsPoipoi/localsend-cli.yazi) - 更新于 2026-11-29
 
 ---
 
@@ -230,4 +232,4 @@
 
 ---
 
-*Last updated: 2026-11-30T05:59:25.459746+00:00*
+*Last updated: 2026-12-07T06:02:07.475969+00:00*
